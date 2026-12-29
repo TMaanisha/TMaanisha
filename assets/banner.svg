@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="bn-title bn-desc">
-  <title id="bn-title">Maanisha T — Web &amp; Frontend Developer</title>
-  <desc id="bn-desc">Minimal dark-mode obsidian hero banner for Maanisha T (@TMaanisha), M.Sc. Software Systems student at PSG College of Technology, Coimbatore.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="bn-title bn-desc">
+  <title id="bn-title">Maanisha T — Frontend &amp; Web Developer</title>
+  <desc id="bn-desc">Clean dark-mode obsidian hero banner for Maanisha T (@TMaanisha), M.Sc. Software Systems student at PSG College of Technology, Coimbatore.</desc>
 
   <defs>
     <!-- Deep obsidian canvas -->
@@ -11,17 +11,17 @@
     </linearGradient>
 
     <!-- Glowing radial ambient orbs -->
-    <radialGradient id="orbCyan" cx="14%" cy="32%" r="44%">
+    <radialGradient id="orbCyan" cx="14%" cy="38%" r="44%">
       <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
       <stop offset="52%" stop-color="#0284C7" stop-opacity="0.07"/>
       <stop offset="100%" stop-color="#070B14" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="orbViolet" cx="82%" cy="62%" r="42%">
-      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.24"/>
+    <radialGradient id="orbViolet" cx="84%" cy="56%" r="44%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.22"/>
       <stop offset="55%" stop-color="#7E22CE" stop-opacity="0.06"/>
       <stop offset="100%" stop-color="#070B14" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="orbMint" cx="50%" cy="94%" r="36%">
+    <radialGradient id="orbMint" cx="54%" cy="96%" r="36%">
       <stop offset="0%" stop-color="#34D399" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#070B14" stop-opacity="0"/>
     </radialGradient>
@@ -40,12 +40,8 @@
     </linearGradient>
     <linearGradient id="outerBorder" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.62"/>
-      <stop offset="46%" stop-color="#334155" stop-opacity="0.48"/>
+      <stop offset="48%" stop-color="#334155" stop-opacity="0.48"/>
       <stop offset="100%" stop-color="#A855F7" stop-opacity="0.64"/>
-    </linearGradient>
-    <linearGradient id="glassCard" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#11192E" stop-opacity="0.88"/>
-      <stop offset="100%" stop-color="#090F1E" stop-opacity="0.72"/>
     </linearGradient>
     <linearGradient id="scanBeam" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
@@ -58,7 +54,7 @@
       <stop offset="100%" stop-color="#050811"/>
     </radialGradient>
 
-    <!-- Animated Figma dot-matrix canvas grid -->
+    <!-- Animated neon dot-matrix canvas grid -->
     <pattern id="dotCanvas" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="1.2" cy="1.2" r="1.05" fill="#64748B" fill-opacity="0.26"/>
       <animateTransform attributeName="patternTransform" type="translate" values="0,0;24,24" dur="18s" repeatCount="indefinite"/>
@@ -82,185 +78,99 @@
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-    <filter id="cardShadow" x="-18%" y="-18%" width="136%" height="146%">
-      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#020617" flood-opacity="0.62"/>
-    </filter>
 
     <clipPath id="heroClip">
-      <rect x="10" y="10" width="1180" height="320" rx="24"/>
+      <rect x="10" y="10" width="1180" height="280" rx="24"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#heroClip)">
     <!-- Background layers -->
-    <rect x="10" y="10" width="1180" height="320" fill="url(#obsidianBg)"/>
-    <rect x="10" y="10" width="1180" height="320" fill="url(#orbCyan)">
+    <rect x="10" y="10" width="1180" height="280" fill="url(#obsidianBg)"/>
+    <rect x="10" y="10" width="1180" height="280" fill="url(#orbCyan)">
       <animate attributeName="opacity" values="0.9;1;0.9" dur="6s" repeatCount="indefinite"/>
     </rect>
-    <rect x="10" y="10" width="1180" height="320" fill="url(#orbViolet)">
+    <rect x="10" y="10" width="1180" height="280" fill="url(#orbViolet)">
       <animate attributeName="opacity" values="1;0.82;1" dur="7s" repeatCount="indefinite"/>
     </rect>
-    <rect x="10" y="10" width="1180" height="320" fill="url(#orbMint)"/>
-    <rect x="10" y="10" width="1180" height="320" fill="url(#dotCanvas)"/>
-    <rect x="10" y="10" width="1180" height="320" fill="url(#majorGrid)"/>
+    <rect x="10" y="10" width="1180" height="280" fill="url(#orbMint)"/>
+    <rect x="10" y="10" width="1180" height="280" fill="url(#dotCanvas)"/>
+    <rect x="10" y="10" width="1180" height="280" fill="url(#majorGrid)"/>
 
     <!-- Subtle top glowing border beam -->
     <rect x="-320" y="10" width="320" height="2.4" fill="url(#scanBeam)">
       <animate attributeName="x" values="-320;1260" dur="5.8s" repeatCount="indefinite"/>
     </rect>
 
-    <!-- LEFT: Glowing Circular "MT" Monogram Badge -->
-    <g transform="translate(150, 170)">
+    <!-- LEFT COLUMN: Glowing Circular "MT" Monogram Badge -->
+    <g transform="translate(168, 150)">
       <!-- Soft breathing aura -->
-      <circle cx="0" cy="0" r="88" fill="#38BDF8" fill-opacity="0.07">
-        <animate attributeName="r" values="84;94;84" dur="4.2s" repeatCount="indefinite"/>
+      <circle cx="0" cy="0" r="92" fill="#38BDF8" fill-opacity="0.07">
+        <animate attributeName="r" values="88;98;88" dur="4.2s" repeatCount="indefinite"/>
         <animate attributeName="fill-opacity" values="0.05;0.11;0.05" dur="4.2s" repeatCount="indefinite"/>
       </circle>
-      <!-- Outer dashed technical orbit -->
-      <circle cx="0" cy="0" r="80" fill="none" stroke="#38BDF8" stroke-opacity="0.28" stroke-dasharray="4 7" stroke-width="1.1">
+      <!-- Outer dashed orbit -->
+      <circle cx="0" cy="0" r="84" fill="none" stroke="#38BDF8" stroke-opacity="0.28" stroke-dasharray="4 7" stroke-width="1.15">
         <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="24s" repeatCount="indefinite"/>
       </circle>
       <!-- Rotating glowing neon ring -->
-      <circle cx="0" cy="0" r="69" fill="none" stroke="url(#ringGrad)" stroke-width="3.6" filter="url(#glowCyan)">
+      <circle cx="0" cy="0" r="73" fill="none" stroke="url(#ringGrad)" stroke-width="3.8" filter="url(#glowCyan)">
         <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="8s" repeatCount="indefinite"/>
       </circle>
       <!-- Inner glass disc -->
-      <circle cx="0" cy="0" r="62" fill="#060A14"/>
-      <circle cx="0" cy="0" r="59" fill="url(#badgeCore)" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1.2"/>
+      <circle cx="0" cy="0" r="65" fill="#060A14"/>
+      <circle cx="0" cy="0" r="62" fill="url(#badgeCore)" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1.2"/>
       <!-- Gloss arc -->
-      <path d="M -44 -19 A 48 48 0 0 1 44 -19 A 58 35 0 0 0 -44 -19 Z" fill="#FFFFFF" fill-opacity="0.06"/>
+      <path d="M -46 -20 A 50 50 0 0 1 46 -20 A 60 36 0 0 0 -46 -20 Z" fill="#FFFFFF" fill-opacity="0.06"/>
       <!-- Monogram "MT" -->
-      <text x="0" y="16" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="44" font-weight="800" letter-spacing="2" fill="url(#heroGrad)" filter="url(#glowSoft)">MT</text>
+      <text x="0" y="17" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="46" font-weight="800" letter-spacing="2" fill="url(#heroGrad)" filter="url(#glowSoft)">MT</text>
     </g>
 
-    <!-- Vertical subtle divider -->
-    <line x1="274" y1="62" x2="274" y2="278" stroke="#334155" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="3 5"/>
+    <!-- Subtle vertical divider -->
+    <line x1="302" y1="52" x2="302" y2="248" stroke="#334155" stroke-opacity="0.32" stroke-width="1" stroke-dasharray="3 5"/>
 
-    <!-- CENTER: Clean Name, Handle, Bio & 3 Pill Badges -->
+    <!-- RIGHT / MAIN AREA: Expanded Balanced Identity, Tagline & 3 Pills -->
     <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">
       <!-- Gradient Name -->
-      <text x="302" y="116" font-size="44" font-weight="800" letter-spacing="1.6" fill="url(#heroGrad)">MAANISHA T</text>
+      <text x="342" y="108" font-size="52" font-weight="800" letter-spacing="2.2" fill="url(#heroGrad)">MAANISHA T</text>
 
-      <!-- @TMaanisha Pill -->
-      <g transform="translate(634, 86)">
-        <rect x="0" y="0" width="122" height="30" rx="15" fill="#0F172A" fill-opacity="0.88" stroke="#A855F7" stroke-opacity="0.62" stroke-width="1.15"/>
-        <text x="61" y="19.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#D8B4FE">@TMaanisha</text>
+      <!-- @TMaanisha Handle Pill -->
+      <g transform="translate(744, 74)">
+        <rect x="0" y="0" width="144" height="34" rx="17" fill="#0F172A" fill-opacity="0.88" stroke="#A855F7" stroke-opacity="0.62" stroke-width="1.2"/>
+        <text x="72" y="22" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#D8B4FE">@TMaanisha</text>
       </g>
 
-      <!-- Clean Bio / Tagline -->
-      <text x="302" y="152" font-size="13.8" font-weight="400" fill="#CBD5E1">
-        Web Developer passionate about frontend development,
+      <!-- Expanded Tagline -->
+      <text x="342" y="148" font-size="16" font-weight="400" fill="#CBD5E1">
+        Web Developer passionate about frontend development, clean UI design,
       </text>
-      <text x="302" y="174" font-size="13.8" font-weight="400" fill="#CBD5E1">
-        clean UI design, and building responsive web experiences.
+      <text x="342" y="172" font-size="16" font-weight="400" fill="#CBD5E1">
+        and building responsive web experiences.
       </text>
 
-      <!-- 3 Clean Pill Badges -->
-      <g font-size="12" font-weight="600">
+      <!-- 3 Clean Pill Badges in a Balanced Full-Width Row -->
+      <g font-size="13" font-weight="600">
         <!-- Pill 1 -->
-        <g transform="translate(302, 204)">
-          <rect x="0" y="0" width="288" height="32" rx="16" fill="#0B1324" fill-opacity="0.86" stroke="#38BDF8" stroke-opacity="0.54" stroke-width="1.1"/>
-          <text x="16" y="20.4" fill="#E0F2FE">🎓  M.Sc. Software Systems • PSG Tech</text>
+        <g transform="translate(342, 200)">
+          <rect x="0" y="0" width="318" height="38" rx="19" fill="#0B1324" fill-opacity="0.86" stroke="#38BDF8" stroke-opacity="0.54" stroke-width="1.15"/>
+          <text x="20" y="23.8" fill="#E0F2FE">🎓  M.Sc. Software Systems • PSG Tech</text>
         </g>
 
         <!-- Pill 2 -->
-        <g transform="translate(602, 204)">
-          <rect x="0" y="0" width="178" height="32" rx="16" fill="#0B1324" fill-opacity="0.86" stroke="#34D399" stroke-opacity="0.54" stroke-width="1.1"/>
-          <text x="16" y="20.4" fill="#D1FAE5">📍  Coimbatore, India</text>
+        <g transform="translate(676, 200)">
+          <rect x="0" y="0" width="198" height="38" rx="19" fill="#0B1324" fill-opacity="0.86" stroke="#34D399" stroke-opacity="0.54" stroke-width="1.15"/>
+          <text x="20" y="23.8" fill="#D1FAE5">📍  Coimbatore, India</text>
         </g>
 
         <!-- Pill 3 -->
-        <g transform="translate(302, 246)">
-          <rect x="0" y="0" width="244" height="32" rx="16" fill="#0B1324" fill-opacity="0.86" stroke="#A855F7" stroke-opacity="0.58" stroke-width="1.1"/>
-          <text x="16" y="20.4" fill="#F3E8FF">💻  Frontend &amp; Web Developer</text>
+        <g transform="translate(890, 200)">
+          <rect x="0" y="0" width="258" height="38" rx="19" fill="#0B1324" fill-opacity="0.86" stroke="#A855F7" stroke-opacity="0.58" stroke-width="1.15"/>
+          <text x="20" y="23.8" fill="#F3E8FF">💻  Frontend &amp; Web Developer</text>
         </g>
-      </g>
-    </g>
-
-    <!-- RIGHT: Floating Animated Figma design-tokens.fig Preview Card -->
-    <g transform="translate(812, 49)" filter="url(#cardShadow)">
-      <animateTransform attributeName="transform" type="translate" values="812,49; 812,43; 812,49" dur="6.2s" repeatCount="indefinite"/>
-
-      <!-- Main mockup card shell -->
-      <rect x="0" y="0" width="346" height="242" rx="18" fill="url(#glassCard)" stroke="url(#outerBorder)" stroke-width="1.25"/>
-
-      <!-- Mockup window top bar -->
-      <circle cx="18" cy="18" r="3.6" fill="#FF5F56"/>
-      <circle cx="31" cy="18" r="3.6" fill="#FFBD2E"/>
-      <circle cx="44" cy="18" r="3.6" fill="#34D399"/>
-      <text x="62" y="21.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#94A3B8">design-tokens.fig</text>
-      <rect x="276" y="10" width="56" height="16" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="0.8"/>
-      <text x="304" y="21" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.6" font-weight="600" fill="#38BDF8">LIVE</text>
-      <line x1="12" y1="34" x2="334" y2="34" stroke="#334155" stroke-opacity="0.4" stroke-width="1"/>
-
-      <!-- Live Figma Selection Box with 4 corner resize handles -->
-      <g transform="translate(18, 48)">
-        <rect x="0" y="0" width="310" height="58" rx="4" fill="#38BDF8" fill-opacity="0.06" stroke="#38BDF8" stroke-width="1.15" stroke-dasharray="4 3">
-          <animate attributeName="stroke-opacity" values="0.65;1;0.65" dur="2.8s" repeatCount="indefinite"/>
-        </rect>
-        <!-- 4 Corner resize handles -->
-        <rect x="-3.5" y="-3.5" width="7" height="7" rx="1" fill="#070B14" stroke="#38BDF8" stroke-width="1.3"/>
-        <rect x="306.5" y="-3.5" width="7" height="7" rx="1" fill="#070B14" stroke="#38BDF8" stroke-width="1.3"/>
-        <rect x="-3.5" y="54.5" width="7" height="7" rx="1" fill="#070B14" stroke="#38BDF8" stroke-width="1.3"/>
-        <rect x="306.5" y="54.5" width="7" height="7" rx="1" fill="#070B14" stroke="#38BDF8" stroke-width="1.3"/>
-        <!-- Dimension tag -->
-        <rect x="118" y="-9" width="74" height="14" rx="4" fill="#38BDF8"/>
-        <text x="155" y="1" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8" font-weight="800" fill="#070B14">310 × 58</text>
-        <!-- Selected Typography Specimen -->
-        <text x="16" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="23" font-weight="800" fill="url(#heroGrad)">Aa Display</text>
-        <text x="158" y="29" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#CBD5E1">Inter • 800 Bold</text>
-        <text x="158" y="44" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.6" fill="#64748B">44px / 1.15 • -0.02em</text>
-      </g>
-
-      <!-- Color Swatches Row -->
-      <text x="18" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" font-weight="700" letter-spacing="0.9" fill="#94A3B8">COLOR SWATCHES</text>
-      <g transform="translate(18, 136)">
-        <rect x="0" y="0" width="54" height="24" rx="6" fill="#38BDF8"/>
-        <text x="27" y="36" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.5" fill="#94A3B8">#38BDF8</text>
-
-        <rect x="64" y="0" width="54" height="24" rx="6" fill="#A855F7"/>
-        <text x="91" y="36" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.5" fill="#94A3B8">#A855F7</text>
-
-        <rect x="128" y="0" width="54" height="24" rx="6" fill="#34D399"/>
-        <text x="155" y="36" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.5" fill="#94A3B8">#34D399</text>
-
-        <rect x="192" y="0" width="54" height="24" rx="6" fill="#F472B6"/>
-        <text x="219" y="36" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.5" fill="#94A3B8">#F472B6</text>
-
-        <rect x="256" y="0" width="54" height="24" rx="6" fill="#0F172A" stroke="#475569" stroke-width="0.9"/>
-        <text x="283" y="36" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.5" fill="#94A3B8">#070B14</text>
-      </g>
-
-      <!-- Typography Tokens -->
-      <text x="18" y="191" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8" font-weight="700" letter-spacing="0.9" fill="#94A3B8">TYPOGRAPHY TOKENS</text>
-      <g transform="translate(18, 198)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9">
-        <rect x="0" y="0" width="149" height="28" rx="7" fill="#0F172A" stroke="#334155" stroke-width="0.9"/>
-        <text x="10" y="17.5" fill="#E2E8F0">H1 / 44px</text>
-        <text x="139" y="17.5" text-anchor="end" fill="#38BDF8">800</text>
-
-        <rect x="161" y="0" width="149" height="28" rx="7" fill="#0F172A" stroke="#334155" stroke-width="0.9"/>
-        <text x="171" y="17.5" fill="#E2E8F0">Mono / 12px</text>
-        <text x="300" y="17.5" text-anchor="end" fill="#A855F7">600</text>
-      </g>
-
-      <!-- Floating Animated Cursor with "Maanisha" Badge -->
-      <g>
-        <animateTransform attributeName="transform" type="translate"
-          values="44,146; 172,146; 272,148; 224,206; 104,80; 44,146"
-          keyTimes="0;0.22;0.44;0.66;0.86;1"
-          dur="10.5s"
-          calcMode="spline"
-          keySplines="0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1; 0.42 0 0.58 1"
-          repeatCount="indefinite"/>
-        <!-- Cursor arrow -->
-        <path d="M 0 0 L 0 17 L 4.6 13.2 L 8.2 19.8 L 11 18.4 L 7.4 11.8 L 12.6 11.8 Z" fill="#A855F7" stroke="#070B14" stroke-width="1.2" stroke-linejoin="round" filter="url(#glowSoft)"/>
-        <!-- Name pill -->
-        <rect x="11" y="15" width="66" height="18" rx="9" fill="#A855F7" stroke="#070B14" stroke-width="1"/>
-        <text x="44" y="27.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="9.5" font-weight="800" fill="#FFFFFF">Maanisha</text>
       </g>
     </g>
   </g>
 
-  <!-- Crisp outer glassmorphic border -->
-  <rect x="10" y="10" width="1180" height="320" rx="24" fill="none" stroke="url(#outerBorder)" stroke-width="1.5"/>
+  <!-- Subtle glowing outer border -->
+  <rect x="10" y="10" width="1180" height="280" rx="24" fill="none" stroke="url(#outerBorder)" stroke-width="1.5"/>
 </svg>
