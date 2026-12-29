@@ -1,122 +1,137 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 156" width="920" height="156" role="img" aria-label="GitHub Profile Statistics for @TMaanisha">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 198" width="1200" height="198" role="img" aria-label="GitHub Telemetry Stats for @TMaanisha">
   <defs>
     <linearGradient id="stBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070b14"/>
-      <stop offset="100%" stop-color="#0d0b1e"/>
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0B0918"/>
     </linearGradient>
     <linearGradient id="stFrame" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.48"/>
-      <stop offset="50%" stop-color="#334155" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.48"/>
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#334155" stop-opacity="0.44"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.52"/>
     </linearGradient>
-    <pattern id="stDots" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r="0.8" fill="#64748b" fill-opacity="0.18"/>
+    <pattern id="stDots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="0.9" fill="#64748B" fill-opacity="0.18"/>
     </pattern>
     <clipPath id="stClip">
-      <rect x="8" y="8" width="904" height="140" rx="20"/>
+      <rect x="10" y="8" width="1180" height="182" rx="22"/>
     </clipPath>
-    <linearGradient id="stBorder0" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#22d3ee" stop-opacity="0.78"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0.22"/></linearGradient><radialGradient id="stGlow0" cx="14%" cy="14%" r="72%"><stop offset="0%" stop-color="#22d3ee" stop-opacity="0.18"/><stop offset="100%" stop-color="#0f172a" stop-opacity="0"/></radialGradient><linearGradient id="stBorder1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#a78bfa" stop-opacity="0.78"/><stop offset="100%" stop-color="#c4b5fd" stop-opacity="0.22"/></linearGradient><radialGradient id="stGlow1" cx="14%" cy="14%" r="72%"><stop offset="0%" stop-color="#a78bfa" stop-opacity="0.18"/><stop offset="100%" stop-color="#0f172a" stop-opacity="0"/></radialGradient><linearGradient id="stBorder2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#f472b6" stop-opacity="0.78"/><stop offset="100%" stop-color="#f9a8d4" stop-opacity="0.22"/></linearGradient><radialGradient id="stGlow2" cx="14%" cy="14%" r="72%"><stop offset="0%" stop-color="#f472b6" stop-opacity="0.18"/><stop offset="100%" stop-color="#0f172a" stop-opacity="0"/></radialGradient><linearGradient id="stBorder3" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#34d399" stop-opacity="0.78"/><stop offset="100%" stop-color="#6ee7b7" stop-opacity="0.22"/></linearGradient><radialGradient id="stGlow3" cx="14%" cy="14%" r="72%"><stop offset="0%" stop-color="#34d399" stop-opacity="0.18"/><stop offset="100%" stop-color="#0f172a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="stB0" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38BDF8" stop-opacity="0.88"/><stop offset="100%" stop-color="#7DD3FC" stop-opacity="0.22"/></linearGradient><radialGradient id="stG0" cx="12%" cy="14%" r="76%"><stop offset="0%" stop-color="#38BDF8" stop-opacity="0.2"/><stop offset="100%" stop-color="#070B14" stop-opacity="0"/></radialGradient><linearGradient id="stBar0" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#38BDF8"/><stop offset="100%" stop-color="#7DD3FC"/></linearGradient><linearGradient id="stB1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#A855F7" stop-opacity="0.88"/><stop offset="100%" stop-color="#D8B4FE" stop-opacity="0.22"/></linearGradient><radialGradient id="stG1" cx="12%" cy="14%" r="76%"><stop offset="0%" stop-color="#A855F7" stop-opacity="0.2"/><stop offset="100%" stop-color="#070B14" stop-opacity="0"/></radialGradient><linearGradient id="stBar1" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#A855F7"/><stop offset="100%" stop-color="#D8B4FE"/></linearGradient><linearGradient id="stB2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F472B6" stop-opacity="0.88"/><stop offset="100%" stop-color="#FBCFE8" stop-opacity="0.22"/></linearGradient><radialGradient id="stG2" cx="12%" cy="14%" r="76%"><stop offset="0%" stop-color="#F472B6" stop-opacity="0.2"/><stop offset="100%" stop-color="#070B14" stop-opacity="0"/></radialGradient><linearGradient id="stBar2" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#F472B6"/><stop offset="100%" stop-color="#FBCFE8"/></linearGradient><linearGradient id="stB3" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#34D399" stop-opacity="0.88"/><stop offset="100%" stop-color="#6EE7B7" stop-opacity="0.22"/></linearGradient><radialGradient id="stG3" cx="12%" cy="14%" r="76%"><stop offset="0%" stop-color="#34D399" stop-opacity="0.2"/><stop offset="100%" stop-color="#070B14" stop-opacity="0"/></radialGradient><linearGradient id="stBar3" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#34D399"/><stop offset="100%" stop-color="#6EE7B7"/></linearGradient>
   </defs>
 
   <g clip-path="url(#stClip)">
-    <rect x="8" y="8" width="904" height="140" fill="url(#stBg)"/>
-    <rect x="8" y="8" width="904" height="140" fill="url(#stDots)"/>
+    <rect x="10" y="8" width="1180" height="182" fill="url(#stBg)"/>
+    <rect x="10" y="8" width="1180" height="182" fill="url(#stDots)"/>
 
-    <!-- Header bar -->
-    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">
-      <path d="M 28 21 L 32 25 L 28 29 L 24 25 Z" fill="none" stroke="#22d3ee" stroke-width="1.3"/>
-      <text x="40" y="28.5" fill="#e2e8f0" font-weight="700" letter-spacing="1.2">GITHUB METRICS • @TMaanisha</text>
-      <text x="894" y="28.5" text-anchor="end" fill="#64748b" font-size="9.2">PREVIEW • RUN ACTION TO SYNC LIVE</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8">
+      <path d="M 38 26 L 42.5 30.5 L 38 35 L 33.5 30.5 Z" fill="none" stroke="#38BDF8" stroke-width="1.4"/>
+      <text x="52" y="34" fill="#E2E8F0" font-weight="700" letter-spacing="1.4">GITHUB TELEMETRY • @TMaanisha</text>
+      <text x="1164" y="34" text-anchor="end" fill="#64748B" font-size="9.5">REST + PUBLIC CALENDAR • UPDATED 2026-12-29 19:29 UTC</text>
     </g>
     
-    <g transform="translate(23, 44)">
-      <rect x="0" y="0" width="208" height="90" rx="15" fill="#0f172a" fill-opacity="0.82"/>
-      <rect x="0" y="0" width="208" height="90" rx="15" fill="url(#stGlow0)"/>
-      <rect x="0" y="0" width="208" height="90" rx="15" fill="none" stroke="url(#stBorder0)" stroke-width="1.25">
-        <animate attributeName="stroke-opacity" values="0.7;1;0.7" dur="3.8s" begin="0.00s" repeatCount="indefinite"/>
+    <g transform="translate(32, 54)">
+      <rect x="0" y="0" width="272" height="122" rx="18" fill="#0B1324" fill-opacity="0.9"/>
+      <rect x="0" y="0" width="272" height="122" rx="18" fill="url(#stG0)"/>
+      <rect x="0" y="0" width="272" height="122" rx="18" fill="none" stroke="url(#stB0)" stroke-width="1.35">
+        <animate attributeName="stroke-opacity" values="0.72;1;0.72" dur="3.6s" begin="0.00s" repeatCount="indefinite"/>
       </rect>
-      <!-- Top accent pill dot -->
-      <circle cx="192" cy="16" r="2.8" fill="#22d3ee">
-        <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" begin="0.00s" repeatCount="indefinite"/>
+      <!-- Status pulse dot -->
+      <circle cx="252" cy="20" r="3.2" fill="#38BDF8">
+        <animate attributeName="opacity" values="1;0.32;1" dur="2.4s" begin="0.00s" repeatCount="indefinite"/>
       </circle>
-      <!-- Icon container -->
-      <rect x="14" y="14" width="34" height="34" rx="10" fill="#083344" fill-opacity="0.62" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="0.9"/>
-      <g transform="translate(19, 19)">
-        <path d="M 10 4 L 18 4 C 19.1 4 20 4.9 20 6 L 20 18 C 20 19.1 19.1 20 18 20 L 6 20 C 4.9 20 4 19.1 4 18 L 4 6 C 4 4.9 4.9 4 6 4 Z" fill="none" stroke="#22d3ee" stroke-width="1.6"/><line x1="8" y1="9.5" x2="16" y2="9.5" stroke="#67e8f9" stroke-width="1.5" stroke-linecap="round"/><line x1="8" y1="13.5" x2="13.5" y2="13.5" stroke="#22d3ee" stroke-width="1.5" stroke-linecap="round"/>
+      <!-- Glowing icon -->
+      <rect x="18" y="16" width="40" height="40" rx="12" fill="#082F49" fill-opacity="0.7" stroke="#38BDF8" stroke-opacity="0.52" stroke-width="1"/>
+      <g transform="translate(26, 24)">
+        <path d="M 5 4 L 19 4 C 20.1 4 21 4.9 21 6 L 21 18 C 21 19.1 20.1 20 19 20 L 5 20 C 3.9 20 3 19.1 3 18 L 3 6 C 3 4.9 3.9 4 5 4 Z" fill="none" stroke="#38BDF8" stroke-width="1.7"/><line x1="7.5" y1="9.5" x2="16.5" y2="9.5" stroke="#7DD3FC" stroke-width="1.6" stroke-linecap="round"/><line x1="7.5" y1="14" x2="13.5" y2="14" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round"/>
       </g>
-      <!-- Metric label -->
-      <text x="58" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.9" fill="#38bdf8">REPOSITORIES</text>
-      <!-- Primary count -->
-      <text x="58" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="29" font-weight="800" fill="#f8fafc">—</text>
+      <!-- Label & Metric -->
+      <text x="70" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="1" fill="#7DD3FC">REPOSITORIES</text>
+      <text x="70" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="36" font-weight="800" fill="#F8FAFC">5</text>
       <!-- Sub-caption -->
-      <text x="15" y="77" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" fill="#64748b">Syncing via GraphQL</text>
+      <text x="20" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">Public Repositories</text>
+      <!-- Animated progress bar -->
+      <rect x="20" y="102" width="232" height="6" rx="3" fill="#1E293B"/>
+      <rect x="20" y="102" width="39" height="6" rx="3" fill="url(#stBar0)">
+        <animate attributeName="width" values="12;39;39" keyTimes="0;0.35;1" dur="3.8s" begin="0.00s" repeatCount="indefinite"/>
+      </rect>
     </g>
-    <g transform="translate(245, 44)">
-      <rect x="0" y="0" width="208" height="90" rx="15" fill="#0f172a" fill-opacity="0.82"/>
-      <rect x="0" y="0" width="208" height="90" rx="15" fill="url(#stGlow1)"/>
-      <rect x="0" y="0" width="208" height="90" rx="15" fill="none" stroke="url(#stBorder1)" stroke-width="1.25">
-        <animate attributeName="stroke-opacity" values="0.7;1;0.7" dur="3.8s" begin="0.55s" repeatCount="indefinite"/>
+    <g transform="translate(320, 54)">
+      <rect x="0" y="0" width="272" height="122" rx="18" fill="#0B1324" fill-opacity="0.9"/>
+      <rect x="0" y="0" width="272" height="122" rx="18" fill="url(#stG1)"/>
+      <rect x="0" y="0" width="272" height="122" rx="18" fill="none" stroke="url(#stB1)" stroke-width="1.35">
+        <animate attributeName="stroke-opacity" values="0.72;1;0.72" dur="3.6s" begin="0.45s" repeatCount="indefinite"/>
       </rect>
-      <!-- Top accent pill dot -->
-      <circle cx="192" cy="16" r="2.8" fill="#a78bfa">
-        <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" begin="0.55s" repeatCount="indefinite"/>
+      <!-- Status pulse dot -->
+      <circle cx="252" cy="20" r="3.2" fill="#A855F7">
+        <animate attributeName="opacity" values="1;0.32;1" dur="2.4s" begin="0.45s" repeatCount="indefinite"/>
       </circle>
-      <!-- Icon container -->
-      <rect x="14" y="14" width="34" height="34" rx="10" fill="#2e1065" fill-opacity="0.62" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="0.9"/>
-      <g transform="translate(19, 19)">
-        <circle cx="9.5" cy="9" r="3" fill="none" stroke="#c4b5fd" stroke-width="1.6"/><path d="M 4 18.5 C 4 15.2 6.5 13.5 9.5 13.5 C 12.5 13.5 15 15.2 15 18.5" fill="none" stroke="#a78bfa" stroke-width="1.6" stroke-linecap="round"/><circle cx="16.2" cy="9.8" r="2.2" fill="none" stroke="#a78bfa" stroke-width="1.4"/><path d="M 16 14 C 18.3 14.1 20 15.5 20 18" fill="none" stroke="#a78bfa" stroke-width="1.4" stroke-linecap="round"/>
+      <!-- Glowing icon -->
+      <rect x="18" y="16" width="40" height="40" rx="12" fill="#2E1065" fill-opacity="0.7" stroke="#A855F7" stroke-opacity="0.52" stroke-width="1"/>
+      <g transform="translate(26, 24)">
+        <circle cx="9.5" cy="9" r="3.2" fill="none" stroke="#D8B4FE" stroke-width="1.6"/><path d="M 3.8 19 C 3.8 15.5 6.3 13.7 9.5 13.7 C 12.7 13.7 15.2 15.5 15.2 19" fill="none" stroke="#A855F7" stroke-width="1.6" stroke-linecap="round"/><circle cx="16.8" cy="9.8" r="2.3" fill="none" stroke="#A855F7" stroke-width="1.5"/><path d="M 16.5 14.2 C 18.8 14.4 20.4 15.8 20.4 18.5" fill="none" stroke="#A855F7" stroke-width="1.5" stroke-linecap="round"/>
       </g>
-      <!-- Metric label -->
-      <text x="58" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.9" fill="#c4b5fd">FOLLOWERS</text>
-      <!-- Primary count -->
-      <text x="58" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="29" font-weight="800" fill="#f8fafc">—</text>
+      <!-- Label & Metric -->
+      <text x="70" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="1" fill="#D8B4FE">FOLLOWERS</text>
+      <text x="70" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="36" font-weight="800" fill="#F8FAFC">1</text>
       <!-- Sub-caption -->
-      <text x="15" y="77" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" fill="#64748b">Syncing via GraphQL</text>
+      <text x="20" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">Developer Network</text>
+      <!-- Animated progress bar -->
+      <rect x="20" y="102" width="232" height="6" rx="3" fill="#1E293B"/>
+      <rect x="20" y="102" width="28" height="6" rx="3" fill="url(#stBar1)">
+        <animate attributeName="width" values="12;28;28" keyTimes="0;0.35;1" dur="3.8s" begin="0.45s" repeatCount="indefinite"/>
+      </rect>
     </g>
-    <g transform="translate(467, 44)">
-      <rect x="0" y="0" width="208" height="90" rx="15" fill="#0f172a" fill-opacity="0.82"/>
-      <rect x="0" y="0" width="208" height="90" rx="15" fill="url(#stGlow2)"/>
-      <rect x="0" y="0" width="208" height="90" rx="15" fill="none" stroke="url(#stBorder2)" stroke-width="1.25">
-        <animate attributeName="stroke-opacity" values="0.7;1;0.7" dur="3.8s" begin="1.10s" repeatCount="indefinite"/>
+    <g transform="translate(608, 54)">
+      <rect x="0" y="0" width="272" height="122" rx="18" fill="#0B1324" fill-opacity="0.9"/>
+      <rect x="0" y="0" width="272" height="122" rx="18" fill="url(#stG2)"/>
+      <rect x="0" y="0" width="272" height="122" rx="18" fill="none" stroke="url(#stB2)" stroke-width="1.35">
+        <animate attributeName="stroke-opacity" values="0.72;1;0.72" dur="3.6s" begin="0.90s" repeatCount="indefinite"/>
       </rect>
-      <!-- Top accent pill dot -->
-      <circle cx="192" cy="16" r="2.8" fill="#f472b6">
-        <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" begin="1.10s" repeatCount="indefinite"/>
+      <!-- Status pulse dot -->
+      <circle cx="252" cy="20" r="3.2" fill="#F472B6">
+        <animate attributeName="opacity" values="1;0.32;1" dur="2.4s" begin="0.90s" repeatCount="indefinite"/>
       </circle>
-      <!-- Icon container -->
-      <rect x="14" y="14" width="34" height="34" rx="10" fill="#4a044e" fill-opacity="0.62" stroke="#f472b6" stroke-opacity="0.45" stroke-width="0.9"/>
-      <g transform="translate(19, 19)">
-        <path d="M 12 19.2 L 5.6 12.9 C 3.6 11 3.6 7.8 5.6 5.9 C 7.5 4.1 10.4 4.3 12 6.5 C 13.6 4.3 16.5 4.1 18.4 5.9 C 20.4 7.8 20.4 11 18.4 12.9 Z" fill="none" stroke="#f472b6" stroke-width="1.6" stroke-linejoin="round"/>
+      <!-- Glowing icon -->
+      <rect x="18" y="16" width="40" height="40" rx="12" fill="#4A044E" fill-opacity="0.7" stroke="#F472B6" stroke-opacity="0.52" stroke-width="1"/>
+      <g transform="translate(26, 24)">
+        <path d="M 12 19.6 L 5.4 13.1 C 3.3 11.1 3.3 7.8 5.4 5.8 C 7.4 3.9 10.4 4.2 12 6.5 C 13.6 4.2 16.6 3.9 18.6 5.8 C 20.7 7.8 20.7 11.1 18.6 13.1 Z" fill="none" stroke="#F472B6" stroke-width="1.65" stroke-linejoin="round"/>
       </g>
-      <!-- Metric label -->
-      <text x="58" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.9" fill="#f9a8d4">FOLLOWING</text>
-      <!-- Primary count -->
-      <text x="58" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="29" font-weight="800" fill="#f8fafc">—</text>
+      <!-- Label & Metric -->
+      <text x="70" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="1" fill="#FBCFE8">FOLLOWING</text>
+      <text x="70" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="36" font-weight="800" fill="#F8FAFC">0</text>
       <!-- Sub-caption -->
-      <text x="15" y="77" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" fill="#64748b">Syncing via GraphQL</text>
+      <text x="20" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">Builders &amp; Designers</text>
+      <!-- Animated progress bar -->
+      <rect x="20" y="102" width="232" height="6" rx="3" fill="#1E293B"/>
+      <rect x="20" y="102" width="14" height="6" rx="3" fill="url(#stBar2)">
+        <animate attributeName="width" values="12;14;14" keyTimes="0;0.35;1" dur="3.8s" begin="0.90s" repeatCount="indefinite"/>
+      </rect>
     </g>
-    <g transform="translate(689, 44)">
-      <rect x="0" y="0" width="208" height="90" rx="15" fill="#0f172a" fill-opacity="0.82"/>
-      <rect x="0" y="0" width="208" height="90" rx="15" fill="url(#stGlow3)"/>
-      <rect x="0" y="0" width="208" height="90" rx="15" fill="none" stroke="url(#stBorder3)" stroke-width="1.25">
-        <animate attributeName="stroke-opacity" values="0.7;1;0.7" dur="3.8s" begin="1.65s" repeatCount="indefinite"/>
+    <g transform="translate(896, 54)">
+      <rect x="0" y="0" width="272" height="122" rx="18" fill="#0B1324" fill-opacity="0.9"/>
+      <rect x="0" y="0" width="272" height="122" rx="18" fill="url(#stG3)"/>
+      <rect x="0" y="0" width="272" height="122" rx="18" fill="none" stroke="url(#stB3)" stroke-width="1.35">
+        <animate attributeName="stroke-opacity" values="0.72;1;0.72" dur="3.6s" begin="1.35s" repeatCount="indefinite"/>
       </rect>
-      <!-- Top accent pill dot -->
-      <circle cx="192" cy="16" r="2.8" fill="#34d399">
-        <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" begin="1.65s" repeatCount="indefinite"/>
+      <!-- Status pulse dot -->
+      <circle cx="252" cy="20" r="3.2" fill="#34D399">
+        <animate attributeName="opacity" values="1;0.32;1" dur="2.4s" begin="1.35s" repeatCount="indefinite"/>
       </circle>
-      <!-- Icon container -->
-      <rect x="14" y="14" width="34" height="34" rx="10" fill="#064e3b" fill-opacity="0.62" stroke="#34d399" stroke-opacity="0.45" stroke-width="0.9"/>
-      <g transform="translate(19, 19)">
-        <rect x="4" y="4" width="6.5" height="6.5" rx="1.6" fill="#065f46" stroke="#34d399" stroke-width="1.2"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6" fill="#34d399"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6" fill="#10b981"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.6" fill="#6ee7b7"/>
+      <!-- Glowing icon -->
+      <rect x="18" y="16" width="40" height="40" rx="12" fill="#064E3B" fill-opacity="0.7" stroke="#34D399" stroke-opacity="0.52" stroke-width="1"/>
+      <g transform="translate(26, 24)">
+        <rect x="3.5" y="3.5" width="7" height="7" rx="1.8" fill="#065F46" stroke="#34D399" stroke-width="1.3"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.8" fill="#34D399"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.8" fill="#10B981"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.8" fill="#6EE7B7"/>
       </g>
-      <!-- Metric label -->
-      <text x="58" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.9" fill="#6ee7b7">CONTRIBUTIONS</text>
-      <!-- Primary count -->
-      <text x="58" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="29" font-weight="800" fill="#f8fafc">—</text>
+      <!-- Label & Metric -->
+      <text x="70" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="1" fill="#6EE7B7">CONTRIBUTIONS</text>
+      <text x="70" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="36" font-weight="800" fill="#F8FAFC">11</text>
       <!-- Sub-caption -->
-      <text x="15" y="77" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" fill="#64748b">Syncing via GraphQL</text>
+      <text x="20" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748B">Last 52 Weeks</text>
+      <!-- Animated progress bar -->
+      <rect x="20" y="102" width="232" height="6" rx="3" fill="#1E293B"/>
+      <rect x="20" y="102" width="28" height="6" rx="3" fill="url(#stBar3)">
+        <animate attributeName="width" values="12;28;28" keyTimes="0;0.35;1" dur="3.8s" begin="1.35s" repeatCount="indefinite"/>
+      </rect>
     </g>
   </g>
-  <rect x="8" y="8" width="904" height="140" rx="20" fill="none" stroke="url(#stFrame)" stroke-width="1.3"/>
+  <rect x="10" y="8" width="1180" height="182" rx="22" fill="none" stroke="url(#stFrame)" stroke-width="1.35"/>
 </svg>

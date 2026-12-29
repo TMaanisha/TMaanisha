@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 388 60" width="388" height="60" role="img" aria-label="Explore Repositories">
+  <defs>
+    <linearGradient id="brBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C1B33"/>
+      <stop offset="100%" stop-color="#070B14"/>
+    </linearGradient>
+    <linearGradient id="brBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="384" height="56" rx="15" fill="url(#brBg)" stroke="url(#brBorder)" stroke-width="1.35"/>
+  <circle cx="32" cy="30" r="14" fill="#082F49" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1"/>
+  <path d="M 27 25 L 37 25 L 37 35 L 27 35 Z" fill="none" stroke="#38BDF8" stroke-width="1.5"/>
+  <line x1="29.5" y1="28.5" x2="34.5" y2="28.5" stroke="#7DD3FC" stroke-width="1.3"/>
+  <line x1="29.5" y1="31.5" x2="33" y2="31.5" stroke="#38BDF8" stroke-width="1.3"/>
+  <text x="58" y="27.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14.5" font-weight="700" fill="#F8FAFC">Explore Repositories</text>
+  <text x="58" y="43.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#7DD3FC">github.com/TMaanisha</text>
+  <text x="364" y="35.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="700" fill="#38BDF8">→</text>
+</svg>

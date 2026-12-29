@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 388 60" width="388" height="60" role="img" aria-label="LinkedIn: in/maanisha-t">
+  <defs>
+    <linearGradient id="blBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#191030"/>
+      <stop offset="100%" stop-color="#070B14"/>
+    </linearGradient>
+    <linearGradient id="blBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="384" height="56" rx="15" fill="url(#blBg)" stroke="url(#blBorder)" stroke-width="1.35"/>
+  <rect x="18" y="16" width="28" height="28" rx="7" fill="#3B0764" stroke="#A855F7" stroke-opacity="0.65" stroke-width="1"/>
+  <text x="32" y="35" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="800" fill="#E9D5FF">in</text>
+  <text x="58" y="27.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14.5" font-weight="700" fill="#F8FAFC">Connect on LinkedIn</text>
+  <text x="58" y="43.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#D8B4FE">in/maanisha-t</text>
+  <text x="364" y="35.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16.5" font-weight="700" fill="#A855F7">↗</text>
+</svg>

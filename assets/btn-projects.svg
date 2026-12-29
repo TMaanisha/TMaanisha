@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 388 60" width="388" height="60" role="img" aria-label="Featured Projects">
+  <defs>
+    <linearGradient id="bpBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09211B"/>
+      <stop offset="100%" stop-color="#070B14"/>
+    </linearGradient>
+    <linearGradient id="bpBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="384" height="56" rx="15" fill="url(#bpBg)" stroke="url(#bpBorder)" stroke-width="1.35"/>
+  <circle cx="32" cy="30" r="14" fill="#064E3B" stroke="#34D399" stroke-opacity="0.62" stroke-width="1"/>
+  <path d="M 32 22 L 34.4 27.6 L 40 30 L 34.4 32.4 L 32 38 L 29.6 32.4 L 24 30 L 29.6 27.6 Z" fill="#34D399"/>
+  <text x="58" y="27.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14.5" font-weight="700" fill="#F8FAFC">Featured Projects</text>
+  <text x="58" y="43.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#6EE7B7">3 Flagship Builds</text>
+  <text x="364" y="35.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="700" fill="#34D399">↓</text>
+</svg>
