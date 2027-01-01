@@ -178,7 +178,7 @@
       <circle cx="38" cy="278" r="3.4" fill="#34D399">
         <animate attributeName="opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite"/>
       </circle>
-      <text x="50" y="281.5" fill="#94A3B8">GRAPHQL API • 16 contributions • 5 active days • Longest 2d • Current 2d</text>
+      <text x="50" y="281.5" fill="#94A3B8">GRAPHQL API • 16 contributions • 5 active days • Longest 2d • Current 0d</text>
       <text x="1032" y="281.5" text-anchor="end" fill="#64748B">Less</text>
       <rect x="1042" y="271" width="14" height="14" rx="3" fill="#101828" stroke="#1E293B" stroke-width="0.7"/><rect x="1062" y="271" width="14" height="14" rx="3" fill="#0E4429" stroke="#14532D" stroke-width="0.7"/><rect x="1082" y="271" width="14" height="14" rx="3" fill="#006D32" stroke="#16A34A" stroke-width="0.7"/><rect x="1102" y="271" width="14" height="14" rx="3" fill="#26A641" stroke="#22C55E" stroke-width="0.7"/><rect x="1122" y="271" width="14" height="14" rx="3" fill="#39D353" stroke="#4ADE80" stroke-width="0.7"/>
       <text x="1146" y="281.5" fill="#64748B">More</text>
